@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Laporan Mingguan Warden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Laporan Mingguan Warden</h1>
+        <p>Sila isikan maklumat laporan di bawah.</p>
+        
+        <form id="laporanForm">
+            <label for="namaWarden">Nama Warden:</label>
+            <input type="text" id="namaWarden" name="namaWarden" required>
+            
+            <label for="tarikh">Tarikh Bertugas:</label>
+            <input type="date" id="tarikh" name="tarikh" required>
+
+            <label for="disiplin">Laporan Disiplin:</label>
+            <textarea id="disiplin" name="disiplin" rows="5" required></textarea>
+
+            <label for="kebersihan">Laporan Kebersihan:</label>
+            <textarea id="kebersihan" name="kebersihan" rows="5" required></textarea>
+
+            <label for="dewanMakan">Dewan Makan:</label>
+            <textarea id="dewanMakan" name="dewanMakan" rows="5" required></textarea>
+
+            <label for="kesihatan">Laporan Kesihatan:</label>
+            <textarea id="kesihatan" name="kesihatan" rows="5" required></textarea>
+
+            <label for="rollCall">Gambar Roll Call:</label>
+            <input type="file" id="rollCall" name="rollCall" accept="image/*">
+
+            <label for="ulasanWarden">Ulasan Warden:</label>
+            <textarea id="ulasanWarden" name="ulasanWarden" rows="5" required></textarea>
+
+            <button type="submit">Hantar Laporan</button>
+        </form>
+        
+        <div id="status"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
